@@ -58,6 +58,11 @@
   weight = 32
 
 [[main]]
+  name = "Samples"
+  url = "/directus-ui/"
+  weight = 35
+
+[[main]]
   name = "News"
   pageRef = "/news/"
   weight = 40
